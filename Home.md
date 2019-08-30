@@ -27,3 +27,5 @@ Quand celui-ci est absent, Diogo et Damien auront la casquette du Reviewer et v�
 L'équipe doit fournir le wiki contenant _la stratégie de travail_ pour 14h le 30 août 2019.
 
 L'équipe doit ensuite fournir une première version de l'UML à 15h le 30 août 2019.
+
+## UML

@@ -1,2 +1,1 @@
-### Stratégie de travail
-### UML
+### Stratégie de travail 

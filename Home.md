@@ -12,7 +12,7 @@ Ce lien sera envoyé à l'adresse Email du client _Nicolas Glassey_.
 Tout d'abord Damien réfléchira aux fonctionnalités du professeur sur le site.
 Diogo quand à lui regardera aux fonctionnalités des élèves sur le site.
 
-Ils mettront leur idées en commun après 20 minutes.
+Ils mettront leur schémas en commun après 20 minutes.
 
 Pour la création de l'UML, Damien s'occupera de la réalisation finale de celui-ci.
 

@@ -51,3 +51,5 @@ De ce fait, nous avons:
 * Peut effacer un exercice
 
 **Information**: Toute personne peut avoir le rôle d'élève, comme le rôle d'enseignant.
+
+![UML](https://image.noelshack.com/fichiers/2019/35/5/1567168911-uml100.png)

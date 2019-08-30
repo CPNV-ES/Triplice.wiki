@@ -30,26 +30,23 @@ L'équipe doit ensuite fournir une première version de l'UML à 15h le 30 août
 
 ## UML
 
-Nous avons choisi de séparer le type d'utilisateur pour une question de lisibilité.
-
-De ce fait, nous avons:
+Nous avons choisi de séparer le type d'utilisateur pour une question de lisibilité, mais toute personne peut avoir le rôle d'élève comme celui d'enseignant.
 
 **L'élève**
-* Il peux choisir un exercice sur tous ceux disponibles
-* Il peut répondre aux questions 
-* Il peut rendre l'exercice
-* Il peut corriger un ancien exercice
+* Peut choisir un exercice sur tous ceux disponibles
+* Peut répondre aux questions 
+* Peut rendre l'exercice
+* Peut corriger un ancien exercice
 
 **L'enseignant**
 * Peut créer un exercice
 * Peut modifier un exercice
+* Peut effacer un exercice en cours de création
 * Peut créer des questions sur son exercice
-* Peut éffacer ces questions
+* Peut effacer ces questions
 * Peut valider l'exercice
 * Peut voir les réponses de l'exercice
 * Peut clôturer l'exercice (plus personne ne pourras répondre aux questions)
-* Peut effacer un exercice
-
-**Information**: Toute personne peut avoir le rôle d'élève, comme le rôle d'enseignant.
+* Peut effacer un exercice terminé
 
 ![UML](https://image.noelshack.com/fichiers/2019/35/5/1567168911-uml100.png)

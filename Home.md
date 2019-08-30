@@ -50,4 +50,4 @@ De ce fait, nous avons:
 * Peut clôturer l'exercice (plus personne ne pourras répondre aux questions)
 * Peut effacer un exercice
 
-**Information**: Toute personne peut avoir le rôle d'élève, comme le rôle d'enseignant
+**Information**: Toute personne peut avoir le rôle d'élève, comme le rôle d'enseignant.

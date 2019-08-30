@@ -1,0 +1,1 @@
+Wiki créé par l'équipe Triplice composée de _Xavier Schwab_, _Damien Jakob_, _Diogo Vieira Ferreira_

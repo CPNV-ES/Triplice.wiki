@@ -29,3 +29,23 @@ L'équipe doit fournir le wiki contenant _la stratégie de travail_ pour 14h le 
 L'équipe doit ensuite fournir une première version de l'UML à 15h le 30 août 2019.
 
 ## UML
+
+Nous avons choisi de séparer le type d'utilisateur pour une question de lisibilité.
+
+De ce fait, nous avons:
+**L'élève**
+* Il peux choisir un exercice sur tous ceux disponibles
+* Il peut répondre aux questions 
+* Il peut rendre l'exercice
+* Il peut corriger un ancien exercice
+
+**Le professeur**
+* Peut créer un exercice
+* Peut modifier un exercice
+* Peut créer des questions sur son exercice
+* Peut éffacer ces questions
+* Peut valider l'exercice
+* Peut voir les réponses de l'exercice
+* Peut clôturer l'exercice (plus personne ne pourras répondre aux questions)
+* Peut effacer un exercice
+

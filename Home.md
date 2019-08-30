@@ -19,3 +19,8 @@ Pour la création de l'UML, Damien s'occupera de la réalisation finale de celui
 Xavier Schwab aura la casquette du _Reviewer_, c'est à dire qu'il vérifiera souvent que nous suivions le bon chemin.
 
 Quand celui-ci est absent, Diogo et Damien auront la casquette du Reviewer et vérifierons chacun le travail de l'autre afin d'éviter tout écart. 
+
+### Délais de livraison
+
+L'équipe doit fournir le wiki contenant _la stratégie de travail_ pour 14h le 30 août 2019.
+L'équipe doit ensuite fournir une première version de l'UML à 15h le 30 août 2019.

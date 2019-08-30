@@ -16,6 +16,8 @@ Ils mettront leur schémas en commun après 20 minutes.
 
 Pour la création de l'UML, Damien s'occupera de la réalisation finale de celui-ci.
 
+Diogo sera la personne en charge de mettre à jour le _Wiki_ dès que nécessaire.
+
 Xavier Schwab aura la casquette du _Reviewer_, c'est à dire qu'il vérifiera souvent que nous suivions le bon chemin.
 
 Quand celui-ci est absent, Diogo et Damien auront la casquette du Reviewer et vérifierons chacun le travail de l'autre afin d'éviter tout écart. 

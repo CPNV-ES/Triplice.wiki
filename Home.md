@@ -33,13 +33,14 @@ L'équipe doit ensuite fournir une première version de l'UML à 15h le 30 août
 Nous avons choisi de séparer le type d'utilisateur pour une question de lisibilité.
 
 De ce fait, nous avons:
+
 **L'élève**
 * Il peux choisir un exercice sur tous ceux disponibles
 * Il peut répondre aux questions 
 * Il peut rendre l'exercice
 * Il peut corriger un ancien exercice
 
-**Le professeur**
+**L'enseignant**
 * Peut créer un exercice
 * Peut modifier un exercice
 * Peut créer des questions sur son exercice
@@ -49,3 +50,4 @@ De ce fait, nous avons:
 * Peut clôturer l'exercice (plus personne ne pourras répondre aux questions)
 * Peut effacer un exercice
 
+**Information**: Toute personne peut avoir le rôle d'élève, comme le rôle d'enseignant

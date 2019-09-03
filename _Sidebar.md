@@ -1,3 +1,6 @@
 ### [Accueil](https://github.com/CPNV-ES/Triplice/wiki#bienvenue-sur-la-page-du-projet-looper)
 ### [Stratégie de travail](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail)
 ### [UML](https://github.com/CPNV-ES/Triplice/wiki#uml)
+### [Stratégie de travail#2](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail2)
+### [MCD](https://github.com/CPNV-ES/Triplice/wiki#mcd)
+### [MLD](https://github.com/CPNV-ES/Triplice/wiki#mld)

@@ -50,3 +50,28 @@ Nous avons choisi de séparer le type d'utilisateur pour une question de lisibil
 * Peut effacer un exercice terminé
 
 ![UML](https://image.noelshack.com/fichiers/2019/35/5/1567168911-uml100.png)
+
+# MCD
+
+Pour créer notre MCD, nous nous sommes basé sur les informations suivantes:
+
+* Un enseignant peut créer un exercice
+* Un exercice peut contenir plusieurs questions
+* Un exercice possède un status (exemple: création en cours, validé et clôturé)
+* Chaque question possède un type de réponse attendue (par exemple: 1 ligne, plusieurs lignes, etc...)
+
+* Un élève peut répondre à plusieurs questions
+* Le nom de l'élève n'est pas demandé, nous n'enregistrons que la date et l'heure de la prise de l'exercice
+
+# MLD
+
+Notre base de données contiendra les tables suivantes:
+
+### ExerciceStatus
+**status** de type VARCHAR, permet de savoir à quelle étape est l'exercice
+
+### Exercices
+**name** de type VARCHAR, permet de donner un nom à l'exercice
+
+### Questions
+**label** de type VARCHAR, contient 

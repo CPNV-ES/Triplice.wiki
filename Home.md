@@ -1,7 +1,7 @@
 # Bienvenue sur la page du projet **Looper**.
 
-## Stratégie de travail 
-
+## Stratégie de travail
+`30.08.19`
 ### Méthode de livraison
 
 L'équipe Triplice compte livrer le projet **Looper** et son _Wiki_ par le biais d'un lien GitHub.
@@ -51,7 +51,19 @@ Nous avons choisi de séparer le type d'utilisateur pour une question de lisibil
 
 ![UML](https://image.noelshack.com/fichiers/2019/35/5/1567168911-uml100.png)
 
-# MCD
+## Stratégie de travail#2
+`03.09.2019`
+Damien créera un MCD de la base de données.
+Puis Xavier fera tous les cas d'utilisation concernant l'élève,
+Quand à Diogo, il créera tous les cas d'utilisations pour l'enseignant.
+
+A 8h30, Xavier et Diogo vérifierons avec Damien le bon déroulement du MCD. Si celui-ci est validé par les 2 Damien fera un MLD.
+Quand à Xavier et Diogo finirons les Uses Cases.
+A 10h, Damien et Xavier regarderont ensemble les use cases et diogo mettra à jour le wiki afin d'ajouter le MCD et MLD.
+
+A 10h15 nous nous retrouverons pour mettre corriger les éventuelles erreurs dans les cas d'utilisation.
+
+## MCD
 
 Pour créer notre MCD, nous nous sommes basé sur les informations suivantes:
 
@@ -63,7 +75,7 @@ Pour créer notre MCD, nous nous sommes basé sur les informations suivantes:
 * Un élève peut répondre à plusieurs questions
 * Le nom de l'élève n'est pas demandé, nous n'enregistrons que la date et l'heure de la prise de l'exercice
 
-# MLD
+## MLD
 
 Notre base de données contiendra les tables suivantes:
 
@@ -72,6 +84,22 @@ Notre base de données contiendra les tables suivantes:
 
 ### Exercices
 **name** de type VARCHAR, permet de donner un nom à l'exercice
+**fkExerciseStatus** de type INT, permet de définir si l'état actuel de l'exercice (création en cours, validé et clôturé) 
 
 ### Questions
-**label** de type VARCHAR, contient 
+**label** de type VARCHAR, contient le texte de notre question
+**fkExercise** de type INT, permet de lier la question à un exercice 
+**fkQuestionType** de type INT, permet de connaître le type de réponse attendue 
+
+### QuestionsTypes
+**type** de type VARCHAR, permet de savoir le type de réponses attendues
+
+### Answers
+**content** de type TEXT, contient la réponse d'une question
+**fkQuestion** de type INT, permet de savoir à quelle question nous répondons
+**fkTake** de type INT, permet de savoir qui a répondu à la question
+
+### Takes
+**saveTime** de type DATETIME, permet de savoir quand et à quelle heure la question à été prise
+
+si deux personnes prennent un ticket au même temps, cela créera 2 entrées, permettant de savoir qui à répondu quoi.

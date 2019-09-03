@@ -108,3 +108,13 @@ Notre base de données contiendra les tables suivantes:
 **saveTime** de type DATETIME, permet de savoir quand et à quelle heure la question à été prise
 
 si deux personnes prennent un exercice au même temps, cela créera 2 entrées, permettant de savoir qui à répondu quoi.
+
+## Stratégie de travail#3
+`03.09.2019`
+
+Le 06.09.2019, l'équipe _Triplice_ se connectera sur le sous-domaine MyCPNV fourni par _Pascal Hurni_ afin de créer les identifiants pour les différents services dont nous aurons besoin.
+
+Damien s'occupera de créer le script permettant de créer la base de données et les différentes tables.
+Xavier s'occupera de créer la page d'accueil et take an exercice.
+Diogo fera l'interface de la page manage an exercice.
+Damien fera la page create an exercice.

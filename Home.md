@@ -107,4 +107,4 @@ Notre base de données contiendra les tables suivantes:
 ### Takes
 **saveTime** de type DATETIME, permet de savoir quand et à quelle heure la question à été prise
 
-si deux personnes prennent un ticket au même temps, cela créera 2 entrées, permettant de savoir qui à répondu quoi.
+si deux personnes prennent un exercice au même temps, cela créera 2 entrées, permettant de savoir qui à répondu quoi.

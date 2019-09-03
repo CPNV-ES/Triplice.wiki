@@ -1,7 +1,7 @@
 # Bienvenue sur la page du projet **Looper**.
 
 ## Stratégie de travail
-`30.08.19`
+`30.08.2019`
 ### Méthode de livraison
 
 L'équipe Triplice compte livrer le projet **Looper** et son _Wiki_ par le biais d'un lien GitHub.
@@ -53,6 +53,7 @@ Nous avons choisi de séparer le type d'utilisateur pour une question de lisibil
 
 ## Stratégie de travail#2
 `03.09.2019`
+
 Damien créera un MCD de la base de données.
 Puis Xavier fera tous les cas d'utilisation concernant l'élève,
 Quand à Diogo, il créera tous les cas d'utilisations pour l'enseignant.

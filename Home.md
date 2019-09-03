@@ -112,6 +112,8 @@ si deux personnes prennent un exercice au même temps, cela créera 2 entrées, 
 ## Stratégie de travail#3
 `03.09.2019`
 
+Le 06.09.2019, nous mettrons en place nos critères d'acceptation avant de démarrer la stratégie 3.
+
 Le 06.09.2019, l'équipe _Triplice_ se connectera sur le sous-domaine MyCPNV fourni par _Pascal Hurni_ afin de créer les identifiants pour les différents services dont nous aurons besoin.
 
 Damien s'occupera de créer le script permettant de créer la base de données et les différentes tables.

@@ -75,7 +75,7 @@ Pour créer notre MCD, nous nous sommes basé sur les informations suivantes:
 * Un élève peut répondre à plusieurs questions
 * Le nom de l'élève n'est pas demandé, nous n'enregistrons que la date et l'heure de la prise de l'exercice
 
-![MCD](http://image.noelshack.com/minis/2019/36/2/1567498542-mcd.png)
+![MCD](http://image.noelshack.com/fichiers/2019/36/2/1567498920-mld.png)
 
 
 ## MLD

@@ -82,7 +82,7 @@ Pour créer notre MCD, nous nous sommes basé sur les informations suivantes:
 
 Notre base de données contiendra les tables suivantes:
 
-![MLD](http://image.noelshack.com/minis/2019/36/2/1567498549-mld.png)
+![MLD](https://prnt.sc/p13ddh)
 
 ### ExerciceStatus
 **status** de type VARCHAR, permet de savoir à quelle étape est l'exercice

@@ -4,3 +4,5 @@
 ### [Stratégie de travail#2](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail2)
 ### [MCD](https://github.com/CPNV-ES/Triplice/wiki#mcd)
 ### [MLD](https://github.com/CPNV-ES/Triplice/wiki#mld)
+### [Stratégie de travail#3](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail3)
+### [Use Cases](https://github.com/CPNV-ES/Triplice/wiki#use-cases-rendu)

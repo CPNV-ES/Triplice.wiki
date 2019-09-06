@@ -115,3 +115,9 @@ si deux personnes prennent un exercice au même temps, cela créera 2 entrées, 
 
 Damien et Diogo vont refaire de manière plus lisible les use case comme vu durant GRP1 avec M.Glassey.
 A 10h 35, le document avec tous nos scénarios et nos tests d'acceptation sera accessible depuis le wiki.
+
+Nous n'avons malheureusement pas eu le temps de terminer tous les scénarios le 06.09 à 10h35, de ce fait nous prévoyons de les finir pour 15h.
+
+[Document des USE CASES ](https://docs.google.com/document/d/1rQRDgEJH0ZuXLvDMHFQVA0sYWicC68wORlIs-ec3EzQ/edit?usp=sharing)
+
+ 

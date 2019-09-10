@@ -49,7 +49,7 @@ Nous avons choisi de séparer le type d'utilisateur pour une question de lisibil
 * Peut clôturer l'exercice (plus personne ne pourra répondre aux questions)
 * Peut effacer un exercice terminé
 
-![UML](https://image.noelshack.com/fichiers/2019/35/5/1567168911-uml100.png)
+![UML](http://image.noelshack.com/fichiers/2019/37/2/1568096291-uml100.png)
 
 ## Stratégie de travail#2
 `03.09.2019`

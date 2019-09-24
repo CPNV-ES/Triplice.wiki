@@ -126,4 +126,5 @@ A 10h 35, le document avec tous nos scénarios et nos tests d'acceptation sera a
 Après une vérification des uses cases par M.Hurni, nous corrigerons celles semblant erronées.
 Puis, nous nous répartirons les fonctionnalités du site afin de commencer à le mettre en place.
 nous ferons des insertions de multiples exercices fictifs afin de pouvoir créer une page de gestion.
-Damien fera la création d'un exercice, Diogo quand t'as lui s'occupera de la page de gestion des exercices.
+
+Damien fera la création d'un exercice, Diogo quand t'as lui s'occupera du routage du site.

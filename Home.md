@@ -128,3 +128,10 @@ Puis, nous nous répartirons les fonctionnalités du site afin de commencer à l
 nous ferons des insertions de multiples exercices fictifs afin de pouvoir créer une page de gestion.
 
 Damien fera la création d'un exercice, Diogo quand t'as lui s'occupera du routage du site.
+
+## Stratégie de travail#5
+`27.09.2019`
+
+Gestion du routage à présenter et une première mise en page de l'accueil. 
+La première page devra être visible avec un CSS et une gestion d'erreurs.
+Le tout pour le `01.10.2019`.

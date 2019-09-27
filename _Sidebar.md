@@ -7,3 +7,4 @@
 ### [Stratégie de travail#3](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail3)
 ### [Use Cases](https://github.com/CPNV-ES/Triplice/wiki#use-cases-rendu)
 ### [Stratégie de travail#4](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail4)
+### [Stratégie de travail#5](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail5)

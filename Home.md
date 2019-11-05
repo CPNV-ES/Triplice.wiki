@@ -135,3 +135,11 @@ Damien fera la création d'un exercice, Diogo quand t'as lui s'occupera du routa
 Gestion du routage à présenter et une première mise en page de l'accueil. 
 La première page devra être visible avec un CSS et une gestion d'erreurs.
 Le tout pour le `01.10.2019`.
+
+## Stratégie de travail#6
+`01.10.2019`
+
+Diogo devra corriger les différents styles css de chaque page et terminer tout la page manage.
+Quand à Damien, il s'occupera de toutes les pages demandant une interaction avec la base de donnée, à savoir Take, create/modify.
+
+le tout devra être rendu le `05.11.2019` à 10h35.

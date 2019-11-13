@@ -143,3 +143,11 @@ Diogo devra corriger les différents styles css de chaque page et terminer tout 
 Quand à Damien, il s'occupera de toutes les pages demandant une interaction avec la base de donnée, à savoir Take, create/modify.
 
 le tout devra être rendu le `05.11.2019` à 10h35.
+
+
+## Stratégie de travail#7
+`13.11.2019`
+
+Ayant terminé le site, nous avons décidé de faire des améliorations sur le site.
+Damien s'occupera d'ajouter une taille maximale pour l'insertion des questions et donc modifier la base de données en conséquence.
+Quant à Diogo, il s'occupera de modifier le css pour la page manage afin de limiter la longueur des champs dans les pages results. 

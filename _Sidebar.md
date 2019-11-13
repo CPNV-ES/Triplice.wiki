@@ -9,3 +9,4 @@
 ### [Stratégie de travail#4](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail4)
 ### [Stratégie de travail#5](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail5)
 ### [Stratégie de travail#6](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail6)
+### [Stratégie de travail#7](https://github.com/CPNV-ES/Triplice/wiki#strat%C3%A9gie-de-travail7)

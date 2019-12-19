@@ -1,6 +1,6 @@
 # Bienvenue sur la page du projet **Looper**.
 
-## Stratégie de travail
+## Stratégie de départ
 `30.08.2019`
 ### Méthode de livraison
 
@@ -52,19 +52,6 @@ Nous avons choisi de séparer le type d'utilisateur pour une question de lisibil
 [UML](https://ibb.co/3p5bqSV)
 ![UML](https://i.ibb.co/Vg0GZMb/uml2-PNG.png)
 
-## Stratégie de travail#2
-`03.09.2019`
-
-Damien créera un MCD de la base de données.
-Puis Xavier fera tous les cas d'utilisation concernant l'élève,
-Quand à Diogo, il créera tous les cas d'utilisations pour l'enseignant.
-
-A 8h30, Xavier et Diogo vérifierons avec Damien le bon déroulement du MCD. Si celui-ci est validé par les 2 Damien fera un MLD.
-Quand à Xavier et Diogo finirons les Uses Cases.
-A 10h, Damien et Xavier regarderont ensemble les use cases et diogo mettra à jour le wiki afin d'ajouter le MCD et MLD.
-
-A 10h15 nous nous retrouverons pour mettre corriger les éventuelles erreurs dans les cas d'utilisation.
-
 ## MCD
 
 Pour créer notre MCD, nous nous sommes basé sur les informations suivantes:
@@ -112,17 +99,32 @@ Notre base de données contiendra les tables suivantes:
 
 si deux personnes prennent un exercice au même temps, cela créera 2 entrées, permettant de savoir qui à répondu quoi.
 
-## Stratégie de travail#3
+## Use Cases rendu
+
+[Document des USE CASES ](https://docs.google.com/document/d/1rQRDgEJH0ZuXLvDMHFQVA0sYWicC68wORlIs-ec3EzQ/edit?usp=sharing)
+
+## Stratégie de travail
+
+### N°1
+`03.09.2019`
+
+Damien créera un MCD de la base de données.
+Puis Xavier fera tous les cas d'utilisation concernant l'élève,
+Quand à Diogo, il créera tous les cas d'utilisations pour l'enseignant.
+
+A 8h30, Xavier et Diogo vérifierons avec Damien le bon déroulement du MCD. Si celui-ci est validé par les 2 Damien fera un MLD.
+Quand à Xavier et Diogo finirons les Uses Cases.
+A 10h, Damien et Xavier regarderont ensemble les use cases et diogo mettra à jour le wiki afin d'ajouter le MCD et MLD.
+
+A 10h15 nous nous retrouverons pour mettre corriger les éventuelles erreurs dans les cas d'utilisation.
+
+### N°2
 `06.09.2019`
 
 Damien et Diogo vont refaire de manière plus lisible les use case comme vu durant GRP1 avec M.Glassey.
 A 10h 35, le document avec tous nos scénarios et nos tests d'acceptation sera accessible depuis le wiki.
 
-## Use Cases rendu
-
-[Document des USE CASES ](https://docs.google.com/document/d/1rQRDgEJH0ZuXLvDMHFQVA0sYWicC68wORlIs-ec3EzQ/edit?usp=sharing)
-
-## Stratégie de travail#4
+### N°3
 `10.09.2019`
 
 Après une vérification des uses cases par M.Hurni, nous corrigerons celles semblant erronées.
@@ -131,14 +133,14 @@ nous ferons des insertions de multiples exercices fictifs afin de pouvoir créer
 
 Damien fera la création d'un exercice, Diogo quand t'as lui s'occupera du routage du site.
 
-## Stratégie de travail#5
+### N°4
 `27.09.2019`
 
 Gestion du routage à présenter et une première mise en page de l'accueil. 
 La première page devra être visible avec un CSS et une gestion d'erreurs.
 Le tout pour le `01.10.2019`.
 
-## Stratégie de travail#6
+### N°5
 `01.10.2019`
 
 Diogo devra corriger les différents styles css de chaque page et terminer tout la page manage.
@@ -147,7 +149,7 @@ Quand à Damien, il s'occupera de toutes les pages demandant une interaction ave
 le tout devra être rendu le `05.11.2019` à 10h35.
 
 
-## Stratégie de travail#7
+### N°6
 `13.11.2019`
 
 Ayant terminé le site, nous avons décidé de faire des améliorations sur le site.
